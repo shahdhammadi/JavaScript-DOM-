@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Q46 - Dynamic Table</title>
+</head>
+<body>
+<div id="tableContainer"></div>
+
+<script>
+const data = [
+  {name: "Alice", age: 25, city: "NY"},
+  {name: "Bob", age: 30, city: "LA"},
+  {name: "Charlie", age: 28, city: "Chicago"}
+];
+
+const table = document.createElement('table');
+table.border = "1";
+
+const header = table.insertRow();
+Object.keys(data[0]).forEach(key => {
+  const th = document.createElement('th');
+  th.textContent = key;
+  header.appendChild(th);
+});
+
+data.forEach(obj => {
+  const row = table.insertRow();
+  Object.values(obj).forEach(val => {
+    const cell = row.insertCell();
+    cell.textContent = val;
+  });
+});
+
+document.getElementById('tableContainer').appendChild(table);
+</script>
+</body>
+</html>

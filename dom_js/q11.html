@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8">
+  <title>Q11 - Button bg on load</title>
+</head>
+<body>
+  <button id="myBtn">Click me</button>
+
+  <script>
+    // نغيّر لون خلفية الزر عندما تكتمل تحميل الصفحة
+    window.addEventListener("load", () => {
+      const btn = document.getElementById("myBtn");
+      btn.style.backgroundColor = "#4CAF50"; // أخضر
+      btn.style.color = "white";
+      console.log("Q11: button background changed on load");
+    });
+  </script>
+</body>
+</html>

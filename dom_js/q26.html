@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Q26</title>
+</head>
+<body>
+
+<input id="myInput" type="text" placeholder="Type something and press Enter">
+
+<script>
+  const input = document.getElementById("myInput");
+
+  function submitText() {
+    alert("Enter was pressed! Value = " + input.value);
+  }
+
+  input.addEventListener("keyup", (event) => {
+    if (event.key === "Enter") {
+      submitText();   // تشغيل الدالة
+    }
+  });
+</script>
+
+</body>
+</html>

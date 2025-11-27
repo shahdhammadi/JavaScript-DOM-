@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Q37 - Prepend Element</title>
+</head>
+<body>
+<div id="container">
+  <p>Existing paragraph</p>
+</div>
+
+<script>
+const newP = document.createElement('p');
+newP.textContent = "I am added at the beginning!";
+document.getElementById('container').prepend(newP);
+</script>
+</body>
+</html>

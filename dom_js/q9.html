@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8">
+  <title>Q9 - Change H2 Text</title>
+</head>
+<body>
+  <h2 id="title">Old heading text</h2>
+
+  <script>
+    // نغير نص الـ <h2> مباشرة عند تحميل الصفحة
+    const h2 = document.getElementById("title");
+    h2.textContent = "Welcome to DOM!";
+    console.log("Q9: h2 text changed ->", h2.textContent);
+  </script>
+</body>
+</html>

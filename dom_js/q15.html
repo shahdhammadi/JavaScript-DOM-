@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8">
+  <title>Q15 - Hide Element</title>
+</head>
+<body>
+  <div id="toHide">This element can be hidden.</div>
+  <button id="hideBtn">Hide it</button>
+
+  <script>
+    const toHide = document.getElementById("toHide");
+    const hideBtn = document.getElementById("hideBtn");
+
+    hideBtn.addEventListener("click", () => {
+      toHide.style.display = "none";
+      console.log("Q15: element hidden (display: none)");
+    });
+  </script>
+</body>
+</html>

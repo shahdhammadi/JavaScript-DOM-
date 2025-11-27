@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Q23</title>
+</head>
+<body>
+
+<button id="onceBtn">Click me once</button>
+
+<script>
+  const onceBtn = document.getElementById("onceBtn");
+
+  onceBtn.addEventListener("click", () => {
+    onceBtn.disabled = true;
+    onceBtn.textContent = "Disabled!";
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Q21</title>
+</head>
+<body>
+
+<form id="myForm">
+  <input type="text" placeholder="Your name">
+  <button type="submit">Submit</button>
+</form>
+
+<script>
+  const form = document.getElementById("myForm");
+
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    console.log("Form submitted WITHOUT reloading!");
+  });
+</script>
+
+</body>
+</html>

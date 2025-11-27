@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8">
+  <title>Q16 - Set img.src dynamically</title>
+  <style>
+    img { max-width: 300px; display:block; margin-bottom:10px; }
+  </style>
+</head>
+<body>
+  <img id="photo" src="" alt="dynamic photo placeholder">
+  <button id="loadPhoto">Load Photo</button>
+
+  <script>
+    const photo = document.getElementById("photo");
+    const loadBtn = document.getElementById("loadPhoto");
+
+    // مثال: عند الضغط نضع رابط صورة (يمكن استبداله برابط حقيقي)
+    loadBtn.addEventListener("click", () => {
+      // هنا نضع رابط صورة عام (يمكن تغييره إلى ملف محلي أو رابط إنترنت)
+      photo.src = "https://static.vecteezy.com/vite/assets/photo-masthead-375-BoK_p8LG.webp";
+      photo.alt = "Loaded image";
+      console.log("Q16: img.src set to", photo.src);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Q33 - Append li</title>
+</head>
+<body>
+<ul id="myList">
+  <li>Item 1</li>
+  <li>Item 2</li>
+</ul>
+
+<script>
+const ul = document.getElementById('myList');
+const li = document.createElement('li');
+li.textContent = "Item 3 (added dynamically)";
+ul.appendChild(li);
+</script>
+</body>
+</html>

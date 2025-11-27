@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Q29 - Next Sibling</title>
+</head>
+<body>
+<p id="p1">Paragraph 1</p>
+<p id="p2">Paragraph 2</p>
+<p id="p3">Paragraph 3</p>
+
+<script>
+const paragraphs = document.querySelectorAll('p');
+paragraphs.forEach(p => {
+  p.addEventListener('click', () => {
+    console.log("Next sibling:", p.nextElementSibling);
+  });
+});
+</script>
+</body>
+</html>

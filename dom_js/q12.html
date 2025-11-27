@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8">
+  <title>Q12 - Paragraph font size</title>
+</head>
+<body>
+  <p>Paragraph one</p>
+  <p>Paragraph two</p>
+  <p>Another paragraph</p>
+
+  <script>
+    // نختار كل الفقرات ونغيّر حجم الخط إلى 20px
+    const paragraphs = document.querySelectorAll("p");
+    paragraphs.forEach(p => p.style.fontSize = "20px");
+    console.log("Q12: changed fontSize for", paragraphs.length, "paragraph(s)");
+  </script>
+</body>
+</html>

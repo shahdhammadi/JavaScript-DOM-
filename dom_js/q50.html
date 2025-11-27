@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Q50 - FAQ Accordion</title>
+<style>
+.answer { display: none; margin-left: 20px; }
+</style>
+</head>
+<body>
+<div id="faq"></div>
+
+<script>
+const faqs = [
+  {q: "What is JS?", a: "JavaScript is a programming language."},
+  {q: "What is DOM?", a: "DOM is the Document Object Model."}
+];
+
+const container = document.getElementById('faq');
+
+faqs.forEach(f => {
+  const q = document.createElement('h3');
+  q.textContent = f.q;
+  const a = document.createElement('p');
+  a.textContent = f.a;
+  a.className = "answer";
+
+  q.addEventListener('click', () => {
+    a.style.display = a.style.display === 'block' ? 'none' : 'block';
+  });
+
+  container.appendChild(q);
+  container.appendChild(a);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Q44 - Dropdown</title>
+<style>
+.content { display: none; border: 1px solid #ccc; padding: 5px; margin-top: 2px; }
+</style>
+</head>
+<body>
+<h3 id="title">Click to toggle</h3>
+<div class="content">This is the dropdown content.</div>
+
+<script>
+const title = document.getElementById('title');
+const content = document.querySelector('.content');
+
+title.addEventListener('click', () => {
+  content.style.display = content.style.display === 'block' ? 'none' : 'block';
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Q54 - Tabs</title>
+<style>
+.tab { display: inline-block; padding: 5px 10px; background: #ccc; margin-right: 2px; cursor: pointer; }
+.tab.active { background: #999; }
+.content { display: none; margin-top: 10px; }
+.content.active { display: block; }
+</style>
+</head>
+<body>
+<div id="tabs">
+  <div class="tab active" data-target="c1">Tab 1</div>
+  <div class="tab" data-target="c2">Tab 2</div>
+  <div class="tab" data-target="c3">Tab 3</div>
+</div>
+
+<div id="contents">
+  <div id="c1" class="content active">Content 1</div>
+  <div id="c2" class="content">Content 2</div>
+  <div id="c3" class="content">Content 3</div>
+</div>
+
+<script>
+const tabs = document.querySelectorAll('.tab');
+const contents = document.querySelectorAll('.content');
+
+tabs.forEach(tab => {
+  tab.addEventListener('click', () => {
+    tabs.forEach(t => t.classList.remove('active'));
+    contents.forEach(c => c.classList.remove('active'));
+
+    tab.classList.add('active');
+    document.getElementById(tab.dataset.target).classList.add('active');
+  });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Q47 - Product List</title>
+</head>
+<body>
+<ul id="products"></ul>
+<div id="details"></div>
+
+<script>
+const products = [
+  {name: "Laptop", price: "$1000", desc: "High performance laptop."},
+  {name: "Phone", price: "$500", desc: "Smartphone with good camera."}
+];
+
+const ul = document.getElementById('products');
+const details = document.getElementById('details');
+
+products.forEach(p => {
+  const li = document.createElement('li');
+  li.textContent = p.name;
+  li.addEventListener('click', () => {
+    details.innerHTML = `<h3>${p.name}</h3><p>${p.desc}</p><p>Price: ${p.price}</p>`;
+  });
+  ul.appendChild(li);
+});
+</script>
+</body>
+</html>

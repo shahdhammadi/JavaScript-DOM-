@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Q34 - Dynamic Button</title>
+</head>
+<body>
+<div id="container"></div>
+
+<script>
+const btn = document.createElement('button');
+btn.textContent = "Click me!";
+btn.addEventListener('click', () => alert("Dynamic button clicked!"));
+document.getElementById('container').appendChild(btn);
+</script>
+</body>
+</html>

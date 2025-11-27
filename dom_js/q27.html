@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Q27 - Parent Element</title>
+</head>
+<body>
+<div id="container">
+  <button id="myButton">Click me</button>
+</div>
+
+<script>
+const btn = document.getElementById('myButton');
+btn.addEventListener('click', () => {
+  console.log("Parent element:", btn.parentElement);
+});
+</script>
+</body>
+</html>

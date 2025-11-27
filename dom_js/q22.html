@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Q22</title>
+</head>
+<body>
+
+<ul id="list">
+  <li>Item A</li>
+  <li>Item B</li>
+  <li>Item C</li>
+</ul>
+
+<script>
+  const lis = document.querySelectorAll("#list li");
+
+  lis.forEach(li => {
+    li.addEventListener("click", () => {
+      lis.forEach(x => x.style.background = "white"); // إعادة تعيين الكل
+      li.style.background = "lightblue"; // تغيير اللي انضغط فقط
+    });
+  });
+</script>
+
+</body>
+</html>

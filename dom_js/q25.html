@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Q25</title>
+</head>
+<body>
+
+<h3>Click any element below:</h3>
+
+<div id="box" style="padding:20px; background:#eee; margin-bottom:10px;">Div Box</div>
+<button id="btn">Button</button>
+<p id="para">Click this paragraph</p>
+
+<script>
+  // نضيف حدث क्लिक على كامل الصفحة
+  document.addEventListener("click", (event) => {
+    console.log("You clicked:", event.target);
+  });
+</script>
+
+</body>
+</html>

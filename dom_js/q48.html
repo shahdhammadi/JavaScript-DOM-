@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Q48 - Image Slider</title>
+<style>
+#slider img { width: 200px; }
+</style>
+</head>
+<body>
+<div id="slider">
+  <button id="prev">Prev</button>
+  <img id="img" src="https://via.placeholder.com/200?text=1">
+  <button id="next">Next</button>
+</div>
+
+<script>
+const images = [
+  "https://static.vecteezy.com/vite/assets/photo-masthead-375-BoK_p8LG.webp",
+  "https://images.ctfassets.net/hrltx12pl8hq/28ECAQiPJZ78hxatLTa7Ts/2f695d869736ae3b0de3e56ceaca3958/free-nature-images.jpg?fit=fill&w=1200&h=630",
+  "https://cdn.pixabay.com/photo/2024/05/26/10/15/bird-8788491_1280.jpg"
+];
+let index = 0;
+const img = document.getElementById('img');
+
+document.getElementById('next').addEventListener('click', () => {
+  index = (index + 1) % images.length;
+  img.src = images[index];
+});
+document.getElementById('prev').addEventListener('click', () => {
+  index = (index - 1 + images.length) % images.length;
+  img.src = images[index];
+});
+</script>
+</body>
+</html>

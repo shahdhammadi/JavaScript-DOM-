@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8">
+  <title>Q14 - Toggle Class</title>
+  <style>
+    .highlight { background: lightblue; }
+  </style>
+</head>
+<body>
+  <p id="text">Click the button to toggle highlight.</p>
+  <button id="toggleBtn">Toggle Highlight</button>
+
+  <script>
+    const text = document.getElementById("text");
+    const btn = document.getElementById("toggleBtn");
+
+    // عند الضغط يتم استدعاء دالة تُبدّل وجود الكلاس
+    btn.addEventListener("click", () => {
+      text.classList.toggle("highlight");
+      console.log("Q14: toggled highlight ->", text.classList.contains("highlight"));
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Q49 - Form Validation</title>
+</head>
+<body>
+<form id="myForm">
+  <input type="text" placeholder="Name"><br><br>
+  <input type="email" placeholder="Email"><br><br>
+  <button type="submit">Submit</button>
+</form>
+
+<script>
+const form = document.getElementById('myForm');
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  form.querySelectorAll('input').forEach(input => {
+    if(input.value.trim() === "") {
+      input.style.border = "2px solid red";
+    } else {
+      input.style.border = "";
+    }
+  });
+});
+</script>
+</body>
+</html>

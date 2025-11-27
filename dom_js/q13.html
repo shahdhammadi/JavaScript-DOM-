@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8">
+  <title>Q13 - classList.add</title>
+  <style>
+    .box { padding: 10px; border: 1px solid #ccc; display: inline-block; }
+    .active { background: gold; border-color: orange; }
+  </style>
+</head>
+<body>
+  <div id="box" class="box">I will become active</div>
+
+  <script>
+    // نضيف الكلاس "active" إلى العنصر
+    const box = document.getElementById("box");
+    box.classList.add("active");
+    console.log("Q13: classList contains ->", box.className);
+  </script>
+</body>
+</html>

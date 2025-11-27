@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Q40 - Clone Element</title>
+</head>
+<body>
+<div id="original">
+  <p>This is the original element</p>
+</div>
+<div id="copyContainer"></div>
+
+<script>
+const original = document.getElementById('original');
+const clone = original.cloneNode(true);
+document.getElementById('copyContainer').appendChild(clone);
+</script>
+</body>
+</html>

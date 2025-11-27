@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Q43 - Highlight LI</title>
+<style>
+.highlight { background-color: yellow; }
+</style>
+</head>
+<body>
+<ul id="myList">
+  <li>Item 1</li>
+  <li>Item 2</li>
+  <li>Item 3</li>
+</ul>
+
+<script>
+const items = document.querySelectorAll('#myList li');
+items.forEach(li => {
+  li.addEventListener('click', () => {
+    items.forEach(i => i.classList.remove('highlight'));
+    li.classList.add('highlight');
+  });
+});
+</script>
+</body>
+</html>

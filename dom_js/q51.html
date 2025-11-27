@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Q51 - Click Counter</title>
+</head>
+<body>
+<button id="clickBtn">Click me!</button>
+<p>Clicked <span id="count">0</span> times.</p>
+
+<script>
+let count = 0;
+const btn = document.getElementById('clickBtn');
+const countSpan = document.getElementById('count');
+
+btn.addEventListener('click', () => {
+  count++;
+  countSpan.textContent = count;
+});
+</script>
+</body>
+</html>
